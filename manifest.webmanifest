@@ -1,0 +1,16 @@
+{
+  "name": "Maxx Streak",
+  "short_name": "Maxx Streak",
+  "description": "Gives you daily tasks for looks, body, skin and study. Each one earns 0.25 points.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F3A3D",
+  "theme_color": "#0F3A3D",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
