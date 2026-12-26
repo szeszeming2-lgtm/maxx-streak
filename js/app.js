@@ -74,7 +74,7 @@
   function drawToday() {
     const l = lines(), t = l.id && T(l.id), run = Core.streak(S, today), ios = /iPhone|iPad|iPod/.test(navigator.userAgent), home = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
     return [
-      ios && !home && !S.hideInstall && h('div', { class: 'bar' }, h('p', { class: 'small' }, 'Before you start: tap Share, then View More, then Add to Home Screen. Open it from there. Points you earn here in Safari don’t move over.'), h('button', { class: 'link small', onclick: () => { S.hideInstall = true; save(); draw(); } }, 'Hide')),
+      ios && !home && !S.hideInstall && h('div', { class: 'bar' }, h('p', { class: 'small' }, 'Before you start: tap Share, then View More, then Add to Home Screen. Can’t see Share? Tap the small button beside the web address first. Then open the app from its new icon. Points you earn here in Safari don’t move over.'), h('button', { class: 'link small', onclick: () => { S.hideInstall = true; save(); draw(); } }, 'Hide')),
       h('header', { class: 'stats' }, h('p', { class: 'quiet small' }, h('span', { class: 'num', id: 'run', style: 'color:var(--chalk)' }, run), 'day streak'), h('p', { class: 'quiet small' }, h('span', { class: 'num', id: 'pts', style: 'color:var(--chalk)' }, pt(Core.points(S, today))), 'points today')),
       quad(), h('div', { class: 'say' }, h('h1', null, l.t), h('p', { class: 'quiet' }, l.s)),
       l.more ? h('button', { class: 'btn wide', id: 'more', onclick: more }, 'Give me 4 more') : t && h('button', { class: 'start', id: 'start', 'data-a': t.a, onclick: () => play(t.id) }, icon(t.i), h('span', null, h('b', null, l.quiet || (D().d.length ? 'Keep going' : 'Start')), t.n)),
